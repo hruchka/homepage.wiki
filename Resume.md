@@ -7,4 +7,4 @@ In today's competitive market of professional jobs, a resume is usually a base r
 * Matches you to the position
 * Can lead to an interview
 
-I hope that my resume example will help you with understanding the main purposes and principles of a good resume and with writing one!
+I hope that my resume example (using HTML, CSS) will help you with understanding the main purposes and principles of a good resume and with writing one!
